@@ -1,5 +1,3 @@
-# DESENVOLVIMENTO DE SISTEMAS ESCALÁVEIS
-
 **1. INTRODUÇÃO**
 
 O desenvolvimento de sistemas escaláveis tornou-se uma necessidade em um mundo onde aplicações precisam lidar com volumes crescentes de usuários e dados. Serviços de grande alcance, como redes sociais e e-commerce, dependem de sistemas que possam crescer horizontal e verticalmente para garantir disponibilidade e desempenho. Segundo Kumar e Verma (2020, p. 22), “a escalabilidade é um dos pilares da arquitetura de software moderna, garantindo que uma aplicação continue a performar bem conforme a demanda aumenta”.
